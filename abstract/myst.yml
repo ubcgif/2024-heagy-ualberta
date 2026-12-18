@@ -35,10 +35,9 @@ project:
   #     title: Download PDF
     # - file: ./presentation/Heagy-2024-Ualberta.pptx
     #   title: Download Slides
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: Slides
       url: presentation/Heagy-2024-Ualberta.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
